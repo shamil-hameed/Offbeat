@@ -364,9 +364,24 @@ a:hover {
 
 /* Responsive Breakpoints */
 @media (max-width: 720px) {
-  .itinerary-grid,
   .photo-gallery {
     grid-template-columns: 1fr;
+  }
+
+  .itinerary-grid {
+    gap: 12px;
+  }
+
+  .itinerary-card img {
+    height: 130px;
+  }
+
+  .itinerary-card-body {
+    padding: 12px;
+  }
+
+  .itinerary-card-title {
+    font-size: 15px;
   }
 
   .header-inner,
