@@ -1,194 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OFFBEAT - Your Home for Travelling</title>
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Offbeat Travel Places shares free travel itineraries, destination guides and map links.">
+  <title>Offbeat Travel Places</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="mobile-container">
-        <!-- TOP UTILITY BAR (Navigates to dedicated pages) -->
-        <header class="top-nav">
-            <a href="#" onclick="switchView('contact-view'); return false;">Contact</a>
-            <span class="divider">|</span>
-            <a href="#" onclick="switchView('privacy-view'); return false;">Privacy</a>
-            <span class="divider">|</span>
-            <a href="#" onclick="switchView('terms-view'); return false;">Terms &amp; Policy</a>
-        </header>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">OFFBEAT<span>TRAVEL PLACES</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="#explore">Explore</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
 
-        <!-- =========================================================
-             VIEW 1: MAIN PAGE
-             ========================================================= -->
-        <main id="main-view" class="view active">
-            <!-- Mini Brand Header -->
-            <div class="brand-mini">
-                <div class="logo-title">
-                    <img src="assets/images/logo.PNG" alt="Offbeat Logo" class="brand-logo">
-                    <span>OFFBEAT</span>
-                </div>
-                <p class="sub-tagline">YOUR HOME FOR TRAVELLING</p>
-            </div>
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">Travel differently &#183; Explore freely</div>
+      <h1>Find your next offbeat adventure.</h1>
+      <p>Discover thoughtful travel itineraries, lesser-known places and practical maps. Plan better, travel further, and explore at your own pace.</p>
+      <a class="button" href="#explore">Explore itineraries</a>
+    </div>
+  </section>
 
-            <!-- Hero Section -->
-            <section class="hero">
-                <div class="pill-badge">
-                    <span class="dot"></span> Best Itineraries
-                </div>
-                <h1 class="hero-title">OFFBEAT</h1>
-                <p class="hero-subtitle">stay connected . enjoy moments</p>
+  <main class="wrap">
+    <div class="section-head" id="explore">
+      <div>
+        <h2>Explore itineraries</h2>
+        <p>Free guides to help you plan your next journey.</p>
+      </div>
+    </div>
 
-                <!-- 3 Action Pills -->
-                <div class="action-pills">
-                    <a href="#about-section" class="pill-btn">
-                        <span class="icon-box">A</span> ABOUT
-                    </a>
-                    <a href="#explore-section" class="pill-btn">
-                        <span class="icon-pin">📍</span> EXPLORE PLACES
-                    </a>
-                    <a href="#" onclick="switchView('contribute-view'); return false;" class="pill-btn">
-                        <span class="icon-sign">🪧</span> CONTRIBUTE
-                    </a>
-                </div>
-            </section>
+    <div class="itinerary-grid" id="itinerary-list"></div>
 
-            <!-- About Section -->
-            <section id="about-section" class="content-block">
-                <h2 class="section-heading">ABOUT</h2>
-                <p class="body-text">
-                    Welcome to Offbeat, created by Muhammad Shamil OH (Student at Mar Athanasius College of Engineering). We help modern travelers discover uncrowded destinations, free route guides, and authentic local experiences without breaking the bank.
-                </p>
-            </section>
+    <section class="contribute">
+      <div>
+        <h2>Know a place worth sharing?</h2>
+        <p>Help other travellers discover it. Send your itinerary or destination suggestion.</p>
+      </div>
+      <a class="button" href="mailto:offbeattravels33@://gmail.com">Contribute by email</a>
+    </section>
+  </main>
 
-            <!-- Explore Section -->
-            <section id="explore-section" class="content-block">
-                <h2 class="section-heading">EXPLORE</h2>
-                <div class="explore-grid" id="places-grid">
-                    <!-- Place cards load automatically from app.js -->
-                </div>
-                <div class="pagination-dots">
-                    <span class="p-dot active"></span>
-                    <span class="p-dot"></span>
-                    <span class="p-dot"></span>
-                    <span class="p-dot"></span>
-                </div>
-            </section>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>&#169; 2026 Offbeat Travel Places &#183; Explore freely.</div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+        <a href="mailto:offbeattravels33@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
 
-            <!-- Contribute Teaser Section -->
-            <section id="contribute-section" class="contribute-block">
-                <h2 class="section-heading">CONTRIBUTE</h2>
-                <p class="contribute-prompt">ARE YOU READY TO CONTRIBUTE</p>
-                <button class="cta-gold-btn" onclick="switchView('contribute-view')">
-                    Click Here
-                </button>
-            </section>
-        </main>
-
-        <!-- =========================================================
-             VIEW 2: PLACE DETAIL PAGE
-             ========================================================= -->
-        <main id="detail-view" class="view">
-            <button class="back-link" onclick="switchView('main-view')">← Back</button>
-            
-            <h1 id="detail-place-name" class="detail-title">Place Name</h1>
-
-            <div class="image-frame cover-frame">
-                <img id="detail-cover-img" src="" alt="Cover Page">
-            </div>
-
-            <section class="content-block">
-                <h2 class="section-heading">ABOUT</h2>
-                <p id="detail-about-text" class="body-text">
-                    Destination overview loads here.
-                </p>
-            </section>
-
-            <section class="content-block">
-                <h2 class="section-heading">ITINERARY</h2>
-                <a id="detail-itinerary-link" href="#" target="_blank" rel="noopener noreferrer" class="clickable-media-card">
-                    <div class="image-frame itinerary-frame">
-                        <img id="detail-itinerary-img" src="" alt="Itinerary Graphic">
-                        <span class="link-badge">📄 Tap to open PDF Itinerary</span>
-                    </div>
-                </a>
-                <p id="detail-itinerary-caption" class="caption-text">
-                    Tap the image above to open the PDF itinerary.
-                </p>
-            </section>
-
-            <section class="content-block">
-                <h2 class="section-heading">MAP DETAILS</h2>
-                <a id="detail-map-link" href="#" target="_blank" rel="noopener noreferrer" class="clickable-media-card">
-                    <div class="image-frame map-frame">
-                        <img id="detail-map-img" src="" alt="Map Details Photo">
-                        <span class="link-badge">📍 Tap to open Google Maps List</span>
-                    </div>
-                </a>
-                <p id="detail-map-caption" class="caption-text">
-                    Tap the map photo above to open the Google Maps location list.
-                </p>
-            </section>
-
-            <section class="content-block">
-                <h2 class="section-heading">GALLERY</h2>
-                <p class="gallery-hint">Tap any photo to view full screen</p>
-                <div class="gallery-grid" id="detail-gallery-grid"></div>
-            </section>
-        </main>
-
-        <!-- =========================================================
-             VIEW 3: DEDICATED CONTRIBUTE PAGE
-             ========================================================= -->
-        <main id="contribute-view" class="view">
-            <button class="back-link" onclick="switchView('main-view')">← Back</button>
-            <h1 class="detail-title">Contribute a Place</h1>
-
-            <div class="contribute-card">
-                <p class="contribute-prompt">WHY CONTRIBUTE TO OFFBEAT?</p>
-                <p class="body-text">
-                    Popular travel sites send everyone to the same crowded spots. By sharing your offbeat discoveries, hidden viewpoints, and budget-friendly routes, you help fellow travelers experience authentic places while keeping local travel knowledge free for everyone.
-                </p>
-
-                <div class="contribute-steps">
-                    <p style="margin-bottom: 6px;"><strong>How to Submit Your Route:</strong></p>
-                    <p><strong>1. Prepare Your Details:</strong> Gather the place name, a short description, your day-by-day itinerary notes, a Google Maps link, and 3–4 clear photos.</p>
-                    <p style="margin-top: 6px;"><strong>2. Send via Email:</strong> Email your details to our curation team using the address below.</p>
-                    <p style="margin-top: 6px;"><strong>3. Verification &amp; Publishing:</strong> Once we verify the route details, we will publish your itinerary on Offbeat with full credit to your name.</p>
-                </div>
-
-                <div class="email-box">
-                    <span>Submission Email Address:</span>
-                    <a href="mailto:offbeattravels33@gmail.com">offbeattravels33@gmail.com</a>
-                </div>
-
-                <button class="cta-gold-btn" onclick="window.location.href='mailto:offbeattravels33@://gmail.com:'">
-                    Open Pre-Filled Email Template
-                </button>
-            </div>
-        </main>
-
-        <!-- =========================================================
-             VIEW 4: DEDICATED CONTACT PAGE
-             ========================================================= -->
-        <main id="contact-view" class="view">
-            <button class="back-link" onclick="switchView('main-view')">← Back</button>
-            <h1 class="detail-title">Contact Us</h1>
-
-            <div class="contribute-card">
-                <p class="contribute-prompt">GET IN TOUCH</p>
-                <p class="body-text">
-                    Have questions about an itinerary, want to report an outdated route, or interested in collaborating with Offbeat? Reach out directly to our team.
-                </p>
-
-                <div class="contribute-steps">
-                    <p><strong>Founder &amp; Curator:</strong> Muhammad Shamil OH</p>
-                    <p><strong>Institution:</strong> Mar Athanasius College of Engineering</p>
-                    <p><strong>Response Time:</strong> Within 24–48 hours</p>
-                </div>
-
-                <div class="email-box">
-                    <span>Official Support &amp; Inquiries Email:</span>
+  <script src="script.js"></script>
+</body>
+</html>
