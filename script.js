@@ -9,7 +9,7 @@ const itineraries = [
     itineraryImg: "image/place1-itinerary.jpg",
     pdfLink: "https://google.com",
     mapImg: "image/place1-map.jpg",
-    mapLink: "https://goo.gl",
+    mapLink: “https://maps.app.goo.gl/g73jSRXia6NtEQ3B7?g_st=i",
     gallery: [
       "image/place1-1.jpg",
       "image/place1-2.jpg"
