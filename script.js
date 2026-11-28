@@ -4,7 +4,7 @@ const itineraries = [
     title: "Chandrakhani Pass Trek",
     meta: "Himachal Pradesh · 3 Days · Moderate",
     snippet: "A scenic high-altitude Himalayan trail connecting Naggar to Malana with panoramic views of Deo Tibba.",
-    cover: "image/place1.jpg",
+    cover: "image/place1.JPG",
     about: "Chandrakhani Pass sits at 3,660 meters in the Kullu valley. Unlike crowded commercial treks, this route winds through quiet pine forests, open alpine meadows, and traditional mountain villages.",
     itineraryImg: "image/place1-itinerary.jpg",
     pdfLink: "https://google.com",
