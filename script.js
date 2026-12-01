@@ -81,6 +81,11 @@ if (postContainer) {
   const params = new URLSearchParams(window.location.search);
   const id = params.get("id");
   const place = itineraries.find(item => item.id === id) || itineraries;
+  const place = itineraries.find(item => item.id === id);
+
+if (!place) {
+    postContainer.innerHTML = "<h2>Destination not found</h2>";
+} else {
 
   document.title = `${place.title} - Offbeat Travel Places`;
 
@@ -196,4 +201,5 @@ ${place.products && place.products.length ? `
       <div class="photo-gallery">${galleryHtml}</div>
     </div>
   `;
+}
 }
