@@ -37,7 +37,7 @@ const itineraries = [
             affiliateLink: "YOUR_AFFILIATE_LINK"
         }
     ]
-},
+,
     gallery: [
       "image/place1-1.jpg",
       "image/place1-2.jpg"
