@@ -17,7 +17,7 @@ const itineraries = [
         },
         {
             title: "Chandrakhani Pass Trek Experience",
-            url: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+            url: "https://youtu.be/fosFzM2ekCA?si=2nV7fTTXBIjjU7uL"
         }
     ],
     products: [
