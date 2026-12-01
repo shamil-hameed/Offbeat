@@ -13,7 +13,7 @@ const itineraries = [
     youtubeVideos: [
         {
             title: "Chandrakhani Pass Trek - Travel Guide",
-            url: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+            url: "https://youtu.be/-F53Kd8GLmQ?si=PPCfDGlfidgxt-BR"
         },
         {
             title: "Chandrakhani Pass Trek Experience",
@@ -24,22 +24,22 @@ const itineraries = [
         {
             name: "Trekking Backpack",
             description: "A backpack for carrying trekking essentials.",
-            affiliateLink: "YOUR_AFFILIATE_LINK"
+            affiliateLink: "https://amzn.in/d/07r9vmFt"
         },
         {
             name: "Trekking Shoes",
             description: "Comfortable footwear for mountain trekking.",
-            affiliateLink: "YOUR_AFFILIATE_LINK"
+            affiliateLink: "https://amzn.in/d/0aIOUKtp"
         },
         {
             name: "Rain Jacket",
             description: "Protection against unexpected rain.",
-            affiliateLink: "YOUR_AFFILIATE_LINK"
+            affiliateLink: "https://amzn.in/d/0cTe9Iwh"
         }
     ],
     gallery: [
       "image/place1-1.jpg",
-      "image/place1-2.jpg"
+      "https://share.google/images/z3qFPmDOi2j6isc0E"
     ]
   },
   {
