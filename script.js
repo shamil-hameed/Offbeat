@@ -6,9 +6,9 @@ const itineraries = [
     snippet: "A scenic high-altitude Himalayan trail connecting Naggar to Malana with panoramic views of Deo Tibba.",
     cover: "image/place1.JPG",
     about: "Chandrakhani Pass sits at 3,660 meters in the Kullu valley. Unlike crowded commercial treks, this route winds through quiet pine forests, open alpine meadows, and traditional mountain villages.",
-    itineraryImg: "image/place1-itinerary.jpg",
+    itineraryImg: "image/place1-itinerary.JPG",
     pdfLink: "https://google.com",
-    mapImg: "image/place1-map.jpg",
+    mapImg: "image/place1-map.JPG",
     mapLink: "https://maps.app.goo.gl/g73jSRXia6NtEQ3B7?g_st=i",
     youtubeVideos: [
         {
@@ -38,8 +38,8 @@ const itineraries = [
         }
     ],
     gallery: [
-      "image/place1-1.jpg",
-      "https://share.google/images/z3qFPmDOi2j6isc0E"
+      "image/place1-1.JPG",
+      "image/place1-2.JPG"
     ]
   },
   {
