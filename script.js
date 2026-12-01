@@ -36,8 +36,7 @@ const itineraries = [
             description: "Protection against unexpected rain.",
             affiliateLink: "YOUR_AFFILIATE_LINK"
         }
-    ]
-,
+    ],
     gallery: [
       "image/place1-1.jpg",
       "image/place1-2.jpg"
@@ -80,7 +79,6 @@ const postContainer = document.getElementById("post-content");
 if (postContainer) {
   const params = new URLSearchParams(window.location.search);
   const id = params.get("id");
-  const place = itineraries.find(item => item.id === id) || itineraries;
   const place = itineraries.find(item => item.id === id);
 
 if (!place) {
