@@ -10,6 +10,34 @@ const itineraries = [
     pdfLink: "https://google.com",
     mapImg: "image/place1-map.jpg",
     mapLink: "https://maps.app.goo.gl/g73jSRXia6NtEQ3B7?g_st=i",
+    youtubeVideos: [
+        {
+            title: "Chandrakhani Pass Trek - Travel Guide",
+            url: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        },
+        {
+            title: "Chandrakhani Pass Trek Experience",
+            url: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+    ],
+    products: [
+        {
+            name: "Trekking Backpack",
+            description: "A backpack for carrying trekking essentials.",
+            affiliateLink: "YOUR_AFFILIATE_LINK"
+        },
+        {
+            name: "Trekking Shoes",
+            description: "Comfortable footwear for mountain trekking.",
+            affiliateLink: "YOUR_AFFILIATE_LINK"
+        },
+        {
+            name: "Rain Jacket",
+            description: "Protection against unexpected rain.",
+            affiliateLink: "YOUR_AFFILIATE_LINK"
+        }
+    ]
+},
     gallery: [
       "image/place1-1.jpg",
       "image/place1-2.jpg"
@@ -80,6 +108,89 @@ if (postContainer) {
       <a class="media-link-box" href="${place.mapLink}" target="_blank" rel="noopener">
         <img src="${place.mapImg}" alt="${place.title} Map">
       </a>
+      <!-- YouTube Videos Section -->
+${place.youtubeVideos && place.youtubeVideos.length ? `
+    <section class="recommend-section youtube-section">
+
+        <h2>Watch &amp; Learn</h2>
+
+        <p>
+            Explore these videos to learn more about
+            this destination before your journey.
+        </p>
+
+        <div class="recommend-grid">
+
+            ${place.youtubeVideos.map(video => `
+                <a class="recommend-card youtube-card"
+                   href="${video.url}"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <div class="recommend-icon">▶</div>
+
+                    <div class="recommend-info">
+                        <h3>${video.title}</h3>
+                        <span>Watch on YouTube ↗</span>
+                    </div>
+
+                </a>
+            `).join("")}
+
+        </div>
+
+    </section>
+` : ""}
+
+
+<!-- Recommended Products Section -->
+${place.products && place.products.length ? `
+    <section class="recommend-section products-section">
+
+        <h2>Recommended Travel Products</h2>
+
+        <p>
+            Planning to visit this destination?
+            Here are some useful products you may need
+            for your journey.
+        </p>
+
+        <div class="recommend-grid">
+
+            ${place.products.map(product => `
+                <div class="recommend-card product-card">
+
+                    <div class="recommend-icon">🎒</div>
+
+                    <div class="recommend-info">
+                        <h3>${product.name}</h3>
+
+                        <p>${product.description}</p>
+
+                        <a class="product-button"
+                           href="${product.affiliateLink}"
+                           target="_blank"
+                           rel="nofollow sponsored noopener noreferrer">
+
+                            Check Product ↗
+
+                        </a>
+                    </div>
+
+                </div>
+            `).join("")}
+
+        </div>
+
+        <p class="affiliate-disclosure">
+            Disclosure: Some links on this page are
+            affiliate links. We may earn a small commission
+            if you purchase through these links, at no
+            additional cost to you.
+        </p>
+
+    </section>
+` : ""}
 
       <h2>Photos</h2>
       <div class="photo-gallery">${galleryHtml}</div>
