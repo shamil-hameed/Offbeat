@@ -398,3 +398,164 @@ a:hover {
     padding: 40px 18px;
   }
 }
+/* ==================================
+   RECOMMENDATION SECTIONS
+================================== */
+
+.recommend-section {
+    margin: 35px 0;
+    padding: 24px;
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+}
+
+.recommend-section h2 {
+    margin: 0 0 10px;
+    font-size: 22px;
+    color: var(--ink);
+}
+
+.recommend-section > p {
+    color: var(--muted);
+    margin: 0 0 20px;
+    font-size: 14px;
+}
+
+
+/* PRODUCT AND VIDEO GRID */
+
+.recommend-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+
+/* RECOMMENDATION CARD */
+
+.recommend-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.recommend-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+}
+
+
+/* ICON */
+
+.recommend-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--soft);
+    border-radius: 12px;
+    font-size: 21px;
+}
+
+
+/* CARD INFORMATION */
+
+.recommend-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.recommend-info h3 {
+    margin: 0 0 7px;
+    font-size: 15px;
+    color: var(--ink);
+}
+
+.recommend-info p {
+    margin: 0 0 10px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+
+/* YOUTUBE LINKS */
+
+.youtube-card {
+    text-decoration: none;
+    color: inherit;
+}
+
+.youtube-card .recommend-icon {
+    background: #fff0f0;
+    color: #e62117;
+}
+
+.youtube-card .recommend-info span {
+    font-size: 12px;
+    color: var(--blue);
+    font-weight: 700;
+}
+
+
+/* PRODUCT BUTTON */
+
+.product-button {
+    display: inline-block;
+    padding: 9px 15px;
+    background: var(--blue);
+    color: #fff !important;
+    text-decoration: none;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: background 0.2s ease;
+}
+
+.product-button:hover {
+    background: var(--blue-dark);
+}
+
+
+/* AFFILIATE DISCLOSURE */
+
+.affiliate-disclosure {
+    margin-top: 20px !important;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+    font-size: 11px !important;
+    line-height: 1.6;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 720px) {
+
+    .recommend-section {
+        padding: 17px;
+        margin: 25px 0;
+    }
+
+    .recommend-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .recommend-card {
+        padding: 14px;
+    }
+
+    .recommend-section h2 {
+        font-size: 19px;
+    }
+
+}
