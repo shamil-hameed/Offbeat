@@ -489,22 +489,18 @@ a:hover {
 
 /* YOUTUBE LINKS */
 
+/* YOUTUBE LINKS */
+
 .youtube-card {
     text-decoration: none;
     color: inherit;
 }
 
-.youtube-card .recommend-icon {
-    background: #fff0f0;
-    color: #e62117;
-}
-
 .youtube-card .recommend-info span {
-    font-size: 12px;
+    font-size: 13px;
     color: var(--blue);
     font-weight: 700;
 }
-
 
 /* PRODUCT BUTTON */
 
@@ -605,4 +601,28 @@ a:hover {
     color: var(--blue);
     font-weight: 600;
     font-size: 14px;
+}
+
+@media (max-width: 480px) {
+    .youtube-card {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .youtube-thumbnail {
+        width: 45%;
+    }
+
+    .youtube-card .recommend-info h3 {
+        font-size: 13px;
+    }
+
+    .youtube-card .recommend-info p {
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+    .youtube-watch {
+        font-size: 11px;
+    }
 }
