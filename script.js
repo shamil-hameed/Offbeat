@@ -130,7 +130,10 @@ ${place.youtubeVideos && place.youtubeVideos.length ? `
                    target="_blank"
                    rel="noopener noreferrer">
 
-                    <div class="recommend-icon">▶</div>
+                   <img class="youtube-thumbnail"
+                   src="${getYouTubeThumbnail(video.url)}"
+                   alt="${video.title}"
+                   loading="lazy">
 
                     <div class="recommend-info">
                         <h3>${video.title}</h3>
