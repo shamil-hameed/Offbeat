@@ -560,14 +560,37 @@ a:hover {
 
 }
 
+.youtube-card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    overflow: hidden;
+    padding: 12px;
+    text-decoration: none;
+}
+
 .youtube-thumbnail {
-    width: 100%;
+    width: 48%;
+    flex-shrink: 0;
     aspect-ratio: 16 / 9;
     object-fit: cover;
-    display: block;
     border-radius: 10px;
 }
 
-.youtube-card {
-    overflow: hidden;
+.youtube-card .recommend-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.youtube-card .recommend-info h3 {
+    margin-top: 0;
+}
+
+.youtube-watch {
+    display: inline-block;
+    margin-top: 8px;
+    color: var(--blue);
+    font-weight: 600;
+    font-size: 14px;
 }
