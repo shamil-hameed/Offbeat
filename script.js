@@ -74,6 +74,30 @@ if (listContainer) {
   `).join("");
 }
 
+function getYouTubeThumbnail(url) {
+    try {
+        const videoUrl = new URL(url);
+        let videoId = videoUrl.searchParams.get("v");
+
+        if (!videoId && videoUrl.hostname.includes("youtu.be")) {
+            videoId = videoUrl.pathname.split("/")[1];
+        }
+
+        if (!videoId) {
+            const match = videoUrl.pathname.match(
+                /\/(shorts|embed|live)\/([^/?]+)/
+            );
+            if (match) videoId = match[2];
+        }
+
+        return videoId
+            ? `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`
+            : "";
+    } catch {
+        return "";
+    }
+}
+
 // Render single itinerary on post.html
 const postContainer = document.getElementById("post-content");
 if (postContainer) {
