@@ -13,11 +13,13 @@ const itineraries = [
     youtubeVideos: [
         {
             title: "Chandrakhani Pass Trek - Travel Guide",
-            url: "https://youtu.be/-F53Kd8GLmQ?si=PPCfDGlfidgxt-BR"
+            url: "https://youtu.be/-F53Kd8GLmQ?si=PPCfDGlfidgxt-BR",
+            description: "A complete guide to the Chandrakhani Pass trekking route."
         },
         {
             title: "Chandrakhani Pass Trek Experience",
-            url: "https://youtu.be/fosFzM2ekCA?si=2nV7fTTXBIjjU7uL"
+            url: "https://youtu.be/fosFzM2ekCA?si=2nV7fTTXBIjjU7uL",
+            description: "Discover the beautiful mountain scenery and trekking experience."
         }
     ],
     products: [
@@ -150,21 +152,30 @@ ${place.youtubeVideos && place.youtubeVideos.length ? `
 
             ${place.youtubeVideos.map(video => `
                 <a class="recommend-card youtube-card"
-                   href="${video.url}"
-                   target="_blank"
-                   rel="noopener noreferrer">
+   href="${video.url}"
+   target="_blank"
+   rel="noopener noreferrer">
 
-                   <img class="youtube-thumbnail"
-                   src="${getYouTubeThumbnail(video.url)}"
-                   alt="${video.title}"
-                   loading="lazy">
+    <img
+        class="youtube-thumbnail"
+        src="${getYouTubeThumbnail(video.url)}"
+        alt="${video.title}"
+        loading="lazy"
+    >
 
-                    <div class="recommend-info">
-                        <h3>${video.title}</h3>
-                        <span>Watch on YouTube ↗</span>
-                    </div>
+    <div class="recommend-info">
 
-                </a>
+        <h3>${video.title}</h3>
+
+        <p>${video.description || "Watch this video to explore the destination and learn more before your journey."}</p>
+
+        <span class="youtube-watch">
+            ▶ Watch on YouTube ↗
+        </span>
+
+    </div>
+
+</a>
             `).join("")}
 
         </div>
