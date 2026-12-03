@@ -23,22 +23,25 @@ const itineraries = [
         }
     ],
     products: [
-        {
-            name: "Trekking Backpack",
-            description: "A backpack for carrying trekking essentials.",
-            affiliateLink: "https://amzn.in/d/07r9vmFt"
-        },
-        {
-            name: "Trekking Shoes",
-            description: "Comfortable footwear for mountain trekking.",
-            affiliateLink: "https://amzn.in/d/0aIOUKtp"
-        },
-        {
-            name: "Rain Jacket",
-            description: "Protection against unexpected rain.",
-            affiliateLink: "https://amzn.in/d/0cTe9Iwh"
-        }
-    ],
+    {
+        name: "Trekking Backpack",
+        description: "A spacious backpack for carrying all your trekking essentials.",
+        image: "https://example.com/backpack.jpg",
+        affiliateLink: "YOUR_AFFILIATE_LINK"
+    },
+    {
+        name: "Trekking Shoes",
+        description: "Comfortable and durable shoes for mountain trails.",
+        image: "https://example.com/shoes.jpg",
+        affiliateLink: "YOUR_AFFILIATE_LINK"
+    },
+    {
+        name: "Rain Jacket",
+        description: "Lightweight waterproof jacket for unexpected rain.",
+        image: "https://example.com/jacket.jpg",
+        affiliateLink: "YOUR_AFFILIATE_LINK"
+    }
+],
     gallery: [
       "image/place1-1.JPG",
       "image/place1-2.JPG"
