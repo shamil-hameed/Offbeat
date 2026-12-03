@@ -26,8 +26,8 @@ const itineraries = [
     {
         name: "Trekking Backpack",
         description: "A spacious backpack for carrying all your trekking essentials.",
-        image: "https://example.com/backpack.jpg",
-        affiliateLink: "YOUR_AFFILIATE_LINK"
+        image: "",
+        affiliateLink: "https://amzn.in/d/0fKNBQXm"
     },
     {
         name: "Trekking Shoes",
