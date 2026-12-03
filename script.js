@@ -201,12 +201,30 @@ ${place.products && place.products.length ? `
 
         <div class="recommend-grid">
 
+            ${place.products && place.products.length ? `
+    <section class="recommend-section products-section">
+
+        <h2>Recommended Travel Products</h2>
+
+        <p>
+            Useful products to make your journey
+            more comfortable and enjoyable.
+        </p>
+
+        <div class="recommend-grid">
+
             ${place.products.map(product => `
                 <div class="recommend-card product-card">
 
-                    <div class="recommend-icon">🎒</div>
+                    <img
+                        class="product-image"
+                        src="${product.image}"
+                        alt="${product.name}"
+                        loading="lazy"
+                    >
 
                     <div class="recommend-info">
+
                         <h3>${product.name}</h3>
 
                         <p>${product.description}</p>
@@ -215,14 +233,25 @@ ${place.products && place.products.length ? `
                            href="${product.affiliateLink}"
                            target="_blank"
                            rel="nofollow sponsored noopener noreferrer">
-
                             Check Product ↗
-
                         </a>
+
                     </div>
 
                 </div>
             `).join("")}
+
+        </div>
+
+        <p class="affiliate-disclosure">
+            Disclosure: Some links on this page are
+            affiliate links. We may earn a small commission
+            if you purchase through these links, at no
+            additional cost to you.
+        </p>
+
+    </section>
+` : ""}
 
         </div>
 
