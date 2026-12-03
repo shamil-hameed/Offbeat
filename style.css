@@ -651,3 +651,33 @@ a:hover {
     width: 100%;
     padding: 18px;
 }
+.product-card {
+    overflow: hidden;
+}
+
+.product-image {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    background: #f5f5f5;
+    border-radius: 10px;
+}
+
+.product-card .recommend-info {
+    padding: 15px;
+}
+
+.product-button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 16px;
+    background: var(--blue);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.product-button:hover {
+    background: var(--blue-dark);
+}
